@@ -16,7 +16,11 @@
         "OFFICE_TEL": 0.93,
         "SUPPORT": 1
       },
-      "extra": null
+      "extra": null,
+      "sub": {
+        "parking": 888,
+        "kidscafe": 148
+      }
     },
     "busan": {
       "columns": [
