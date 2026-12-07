@@ -1,10 +1,5 @@
 {
-  "failing": {
-    "shows/nmk": {
-      "since": "2026-12-07",
-      "error": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=list&menuId=current 받기 실패: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: www.museum.go.kr:443, timeout: "
-    }
-  },
+  "failing": {},
   "structure": {
     "seoul": {
       "columns": [
