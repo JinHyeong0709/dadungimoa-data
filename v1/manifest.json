@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-10T21:06:24.359Z",
+  "publishedAt": "2026-12-11T22:11:02.140Z",
   "programs": {
     "seoul": {
       "file": "seoul.json",
-      "generatedAt": "2026-12-10T21:04:13.882Z",
-      "count": 3773,
-      "sourceFetchedAt": "2026-12-10T21:00:44.151Z",
-      "sourceFingerprint": "439db6957f707d662a5bb2e1a1ef6e6a9952ad39c01b1d24a22596dbb5f8c7f9"
+      "generatedAt": "2026-12-11T22:11:02.105Z",
+      "count": 3774,
+      "sourceFetchedAt": "2026-12-11T22:07:18.107Z",
+      "sourceFingerprint": "547fe21717e9b5142870fa4e05e4dbf46a3eb0afe9aaf6f0715e2c1498768392"
     },
     "busan": {
       "file": "busan.json",
