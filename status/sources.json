@@ -1,5 +1,10 @@
 {
-  "failing": {},
+  "failing": {
+    "steps/supply": {
+      "since": "2026-12-22",
+      "error": "단계 실패 (실행 기록 확인)"
+    }
+  },
   "structure": {
     "seoul": {
       "columns": [
