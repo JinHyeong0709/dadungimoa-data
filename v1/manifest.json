@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "publishedAt": "2026-12-18T16:54:36.866Z",
+  "publishedAt": "2026-12-23T03:54:02.794Z",
   "programs": {
     "seoul": {
       "file": "seoul.json",
-      "generatedAt": "2026-12-18T16:54:36.826Z",
-      "count": 3774,
-      "sourceFetchedAt": "2026-12-18T16:49:44.845Z",
+      "generatedAt": "2026-12-23T03:48:41.899Z",
+      "count": 3766,
+      "sourceFetchedAt": "2026-12-23T03:43:38.634Z",
       "sourceFingerprint": "5ed16e4d6d5003b63b39fde42b7d394697c46fd1385cad1e1c237067ab12cb06"
     },
     "busan": {
       "file": "busan.json",
-      "generatedAt": "2026-12-16T16:10:45.331Z",
-      "count": 3438,
-      "sourceFetchedAt": "2026-12-16T16:07:00.801Z",
+      "generatedAt": "2026-12-23T03:51:09.790Z",
+      "count": 3434,
+      "sourceFetchedAt": "2026-12-23T03:43:49.875Z",
       "sourceFingerprint": "b7f3bcff19dd0d5e765ecddb8d97843ba71e849ddab309a3d1036b54b327910e"
     },
     "chungbuk": {
       "file": "chungbuk.json",
-      "generatedAt": "2026-11-30T00:55:49.670Z",
-      "count": 2571,
-      "sourceFetchedAt": "2026-11-30T00:49:15.602Z",
+      "generatedAt": "2026-12-23T03:52:27.034Z",
+      "count": 2564,
+      "sourceFetchedAt": "2026-12-23T03:43:57.610Z",
       "sourceFingerprint": "87e467fffe882186c02673d1a2082b17f26cb7d3b29b3506b514a82393da1135"
     },
     "daejeon": {
@@ -46,9 +46,9 @@
     },
     "gyeongnam": {
       "file": "gyeongnam.json",
-      "generatedAt": "2026-11-30T00:57:29.443Z",
-      "count": 2083,
-      "sourceFetchedAt": "2026-11-30T00:49:25.441Z",
+      "generatedAt": "2026-12-23T03:54:02.777Z",
+      "count": 2070,
+      "sourceFetchedAt": "2026-12-23T03:45:03.262Z",
       "sourceFingerprint": "010075e8bc2bd5bbda79c32bd9a36724fd3e82ca6b09d69532cafdaf767713ee"
     },
     "gyeongbuk": {
